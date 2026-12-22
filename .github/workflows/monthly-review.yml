@@ -1,0 +1,38 @@
+name: Monthly GitHub review
+
+on:
+  schedule:
+    - cron: "0 0 1 * *"   # 1st of every month, 09:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links
+        run: python scripts/check_links.py > link_report.md
+      - name: Open review issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "Monthly checklist — follow [docs/PLAYBOOK.md](../blob/main/docs/PLAYBOOK.md)."
+            echo
+            echo "- [ ] Any new project, award or experience this month? Add it to \`data/profile.yml\` and give the repo a results-first README."
+            echo "- [ ] Are the 6 pinned repos still the strongest for the roles I'm applying to?"
+            echo "- [ ] Are the numbers in \`data/profile.yml\` and pinned READMEs still correct?"
+            echo "- [ ] Is the CV in \`cv/\` up to date?"
+            echo "- [ ] Fix any broken links below, then close this issue."
+            echo
+            echo "### Link check"
+            cat link_report.md
+          } > body.md
+          gh issue create --title "Monthly GitHub review — $(date +%Y-%m)" --body-file body.md

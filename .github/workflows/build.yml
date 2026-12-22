@@ -1,12 +1,12 @@
 name: Build README
 
 on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**"]
   schedule:
     - cron: "0 0 * * *"   # every day at 09:00 KST
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths-ignore: ["README.md"]
 
 permissions:
   contents: write
@@ -19,7 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Update README
+      - run: pip install pyyaml
+      - name: Build README and chips
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_readme.py
@@ -27,5 +28,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898509+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || (git commit -m "Update recent activity" && git push)
+          git add README.md assets/chips
+          git diff --cached --quiet || (git commit -m "Rebuild profile README" && git push)
