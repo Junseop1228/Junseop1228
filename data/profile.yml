@@ -1,0 +1,94 @@
+# Single source of truth for the GitHub profile README.
+# Edit this file and push — the "Build README" action regenerates README.md and the header chips.
+# Rules: only use numbers you can point to in a repo or a certificate. See docs/PLAYBOOK.md.
+
+name: Junseop Kim
+tagline: Data and optimization for decisions on the shop floor and in the supply chain.
+
+# Header chips. Each becomes assets/chips/<id>-light.svg and <id>-dark.svg.
+# Set enabled: false to hide a chip without deleting it.
+chips:
+  - id: school
+    label: SeoulTech × Northumbria
+    value: Dual degree
+  - id: ielts
+    label: IELTS Academic
+    value: "7.0"
+  - id: sixsigma
+    label: Six Sigma
+    value: Green Belt
+  - id: email
+    label: Email
+    value: junseopkim1228@seoultech.ac.kr
+    href: mailto:junseopkim1228@seoultech.ac.kr
+  - id: cv
+    label: CV
+    value: PDF
+    href: cv/Junseop_Kim_CV.pdf
+    enabled: false   # turn on after the updated CV is placed in cv/
+
+about:
+  - >-
+    I'm an Industrial Engineering (ITM) student at SeoulTech on a dual-degree track with
+    Northumbria University, UK. I like problems where a limited resource has to be spent well —
+    an inspection budget, a test schedule, a team's time.
+  - >-
+    Most recently I led a team of three in the
+    [6th K-AI Manufacturing Data Analysis Competition](https://github.com/Junseop1228/kamp_2026),
+    where ranking parts by risk let the top 10% of inspections catch 14 of 17 defects.
+    I also led a two-person team to
+    [2nd place in SeoulTech's ITM IT Service Idea Contest](https://github.com/Junseop1228/letsgraph)
+    with a job-prep web app built on DART filings, built the backend of a
+    [gold-award LLM data-analysis platform](https://github.com/Junseop1228/2025_Global-Challenger),
+    and presented a UX evaluation study in English to faculty at Northumbria University in early 2026.
+
+# Three-column table. The last column is filled automatically from recently pushed repos.
+columns:
+  - title: Competitions & awards
+    items:
+      - name: letsGraph
+        url: https://github.com/Junseop1228/letsgraph
+        note: 2nd place · ITM IT Service Idea Contest 2026
+      - name: Global Challenger
+        url: https://github.com/Junseop1228/2025_Global-Challenger
+        note: Gold award · LLM data-analysis platform 2025
+      - name: KAMP 2026
+        url: https://github.com/Junseop1228/kamp_2026
+        note: Defect prioritization · team lead
+      - name: DACON Structure Stability
+        url: https://github.com/Junseop1228/DACON_Structure_Stability
+        note: LogLoss 1.67 → 0.033 · team lead
+      - name: LG CNS AI Genius
+        note: Excellent supporter award · 2026
+  - title: Projects
+    items:
+      - name: hybrid-rag-worldcup
+        url: https://github.com/Junseop1228/hybrid-rag-worldcup
+        note: B+ tree to hybrid RAG · nDCG@3 0.666
+      - name: nid-data-mining
+        url: https://github.com/Junseop1228/nid-data-mining
+        note: Intrusion detection · recall 0.53 → 0.60
+      - name: Seoul district early warning
+        private: true
+        note: SQL data pipeline on Seoul open data
+      - name: xv6 kernel
+        private: true
+        note: Operating systems team project
+      - name: big6hub
+        url: https://github.com/Junseop1228/big6hub
+        note: REST API · 32 tests · team lead
+      - name: banking-app
+        url: https://github.com/Junseop1228/banking-app
+        note: Scrum team project, run in English
+      - name: containment
+        url: https://github.com/Junseop1228/containment
+        note: Android sensor game · Kotlin
+  - title: Recent activity
+    auto: recent_activity
+    limit: 5
+
+now: Preparing for the FrontierOR Challenge (Jan 2027) · Open to SCM, logistics and procurement internships in Seoul for 2027
+
+contact:
+  email: junseopkim1228@seoultech.ac.kr
+  location: Seoul, Korea

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="28" viewBox="0 0 298 28" role="img" aria-label="Email: junseopkim1228@seoultech.ac.kr">
+  <rect x="0.5" y="0.5" width="297" height="27" rx="6" fill="#0d1117"/>
+  <path d="M6.5,0.5 H57 V27.5 H6.5 A5.5,5.5 0 0 1 0.5,21.5 V6.5 A5.5,5.5 0 0 1 6.5,0.5 Z" fill="#21262d"/>
+  <rect x="0.5" y="0.5" width="297" height="27" rx="6" fill="none" stroke="#30363d"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" dominant-baseline="central">
+    <text x="11" y="14.0" fill="#8b949e">Email</text>
+    <text x="68" y="14.0" fill="#e6edf3" font-weight="600">junseopkim1228@seoultech.ac.kr</text>
+  </g>
+</svg>
