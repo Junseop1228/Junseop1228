@@ -21,12 +21,9 @@ def fetch_repos():
 
 def build_block(repos):
     picked = [r for r in repos if not r["fork"] and not r["private"] and r["name"] != USER][:LIMIT]
-    lines = []
-    for r in picked:
-        desc = (r["description"] or "").strip()
-        desc = f" — {desc}" if desc else ""
-        lines.append(f"- [{r['name']}]({r['html_url']}){desc} · <sub>updated {r['pushed_at'][:10]}</sub>")
-    return "\n".join(lines)
+    return "\n".join(
+        f"- [{r['name']}]({r['html_url']}) <sub>· {r['pushed_at'][:10]}</sub>" for r in picked
+    )
 
 
 def main():
