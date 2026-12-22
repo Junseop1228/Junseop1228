@@ -92,3 +92,49 @@ now: Preparing for the FrontierOR Challenge (Jan 2027) · Open to SCM, logistics
 contact:
   email: junseopkim1228@seoultech.ac.kr
   location: Seoul, Korea
+
+# Social preview cards (1280x640) drawn by scripts/build_social.py into assets/social/<repo>.png.
+# Upload each PNG in that repo's Settings > General > Social preview.
+social_cards:
+  - repo: kamp_2026
+    context: 6th K-AI Manufacturing Data Analysis Competition
+    title: Injection molding defect prioritization
+    metric: 14 / 17
+    caption: defects caught by inspecting only the top 10% of parts — 8.7× random
+    role: Team lead
+    year: 2026
+  - repo: letsgraph
+    context: SeoulTech ITM IT Service Idea Contest
+    title: "letsGraph: job prep from public filings"
+    metric: 2nd place
+    caption: Silver award, with a live demo in the final round
+    role: Lead, team of 2
+    year: 2026
+  - repo: 2025_Global-Challenger
+    context: ITM Global Challenger
+    title: LLM-assisted data analysis platform
+    metric: Gold
+    caption: Upload a file, get preprocessing, a model and an explanation
+    role: Backend
+    year: 2025
+  - repo: DACON_Structure_Stability
+    context: DACON Structure Stability AI Competition
+    title: Structure stability under domain shift
+    metric: 1.67 → 0.033
+    caption: public LogLoss, from first baseline to final submission
+    role: Team lead
+    year: 2026
+  - repo: nid-data-mining
+    context: Data Mining course project, SeoulTech
+    title: Network intrusion detection
+    metric: 0.53 → 0.60
+    caption: average recall on rare attack classes, 2.5M records
+    role: Team lead
+    year: 2026
+  - repo: hybrid-rag-worldcup
+    context: ITM 411 Database Management, SeoulTech
+    title: From B+ tree to hybrid RAG
+    metric: "0.666"
+    caption: nDCG@3 with vector search, against 0.526 for BM25
+    role: Individual
+    year: 2026

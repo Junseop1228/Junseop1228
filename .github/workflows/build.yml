@@ -19,14 +19,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
+      - run: sudo apt-get install -y -qq fonts-inter
+      - run: pip install pyyaml pillow
       - name: Build README and chips
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/build_readme.py
+        run: |
+          python scripts/build_readme.py
+          python scripts/build_social.py
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898509+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/chips
+          git add README.md assets/chips assets/social
           git diff --cached --quiet || (git commit -m "Rebuild profile README" && git push)
